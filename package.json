@@ -1,0 +1,27 @@
+{
+  "name": "artery-city",
+  "version": "0.1.0",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "dev": "vite --host 0.0.0.0",
+    "build": "vite build",
+    "preview": "vite preview --host 0.0.0.0",
+    "smoke": "node scripts/smoke.mjs",
+    "multiplayer": "node scripts/multiplayer-server.mjs",
+    "multiplayer:test": "node scripts/multiplayer-roundtrip.mjs",
+    "multiplayer:browser-test": "node scripts/multiplayer-browser-check.mjs",
+    "maps:refresh": "node scripts/fetch-osm-maps.mjs"
+  },
+  "dependencies": {
+    "gsap": "^3.13.0",
+    "lucide": "^1.21.0",
+    "three": "^0.184.0",
+    "vite": "^8.0.16",
+    "zustand": "^5.0.5"
+  },
+  "devDependencies": {
+    "graphify": "^1.0.0",
+    "playwright-core": "^1.61.0"
+  }
+}
